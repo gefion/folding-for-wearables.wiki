@@ -4,4 +4,4 @@ In this repository, files concerning the electrostatic simulation of folded sens
 
 -there are two approaches being tested, simulating with FEMM and CST.
 
--currently only accordion folded geometries have successfully modeled, but in /blenderfiles are Miura-ori-attempts in process
+-currently two geometries have been implemented in blender and subsequentially as stl files, accordion fold and miura
